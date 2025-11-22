@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="DemoBlaze Test Suite" verbose="2">
+    <test name="DemoBlaze User Journey Tests">
+        <classes>
+            <class name="com.demoblaze.tests.DemoBlazeTests">
+                <methods>
+                    <include name="testUserRegistration"/>
+                    <include name="testUserLogin"/>
+                    <include name="testCreateOrder"/>
+                    <include name="testUserLogout"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
